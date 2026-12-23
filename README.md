@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hola, soy Renzo González Machuca 👋
 
-<!--
-**RENZO-creator/RENZO-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Licenciatura en Informática en la 
+Universidad Siglo 21, Argentina.
 
-Here are some ideas to get you started:
+Estoy orientando mi formación hacia el Análisis de 
+Datos y Business Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Herramientas y conocimientos
+
+- SQL: consultas, limpieza y análisis de datos.
+- Power BI: Power Query, DAX, modelado y visualización.
+- Excel: análisis de datos y tablas dinámicas.
+- Python: fundamentos de programación.
+
+## Proyectos
+
+- Análisis comercial de ventas con Power BI.
+- Análisis de precios y volúmenes de combustibles 
+  en Argentina (en desarrollo).
+
+## Objetivo profesional
+
+Desarrollarme como Data Analyst o BI Analyst Junior,
+aplicando mis conocimientos a problemas de negocio.
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/renzo-gonzalez-machuca/)
