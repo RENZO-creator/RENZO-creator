@@ -15,7 +15,7 @@ Datos y Business Intelligence.
 
 ## Proyectos
 
-- Análisis comercial de ventas con Power BI.
+- [Análisis comercial de ventas con Power BI](https://github.com/RENZO-creator/power-bi-analisis-ventas)
 - Análisis de precios y volúmenes de combustibles 
   en Argentina (en desarrollo).
 
